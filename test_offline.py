@@ -5,7 +5,7 @@ import copy
 import json
 from pathlib import Path
 
-from traffic_engineering import (
+from sdn_te import (
     SPINE_1,
     SPINE_2,
     build_rules,
@@ -116,3 +116,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
