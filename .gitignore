@@ -11,3 +11,9 @@ __pycache__/
 *.swo
 *~
 .DS_Store
+
+# Archives, captures binaires volumineuses et sources Overleaf
+*.zip
+*.pcap
+rapport/
+presentation/

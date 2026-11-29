@@ -1,0 +1,8 @@
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x10000ee9234f2, duration=1899.255s, table=0, n_packets=1218, n_bytes=169302, send_flow_rem priority=40000,dl_type=0x88cc actions=CONTROLLER:65535,clear_actions
+ cookie=0x10000e1a5f53e, duration=1899.255s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,arp actions=CONTROLLER:65535,clear_actions
+ cookie=0x10000c0cb82c3, duration=1899.255s, table=0, n_packets=1214, n_bytes=168746, send_flow_rem priority=40000,dl_type=0x8942 actions=CONTROLLER:65535,clear_actions
+ cookie=0xb000003a2d4dc7, duration=827.380s, table=0, n_packets=28, n_bytes=2490, send_flow_rem priority=40000,ip,nw_src=10.0.0.3,nw_dst=10.0.0.1 actions=output:2
+ cookie=0xb0000073d1382a, duration=827.380s, table=0, n_packets=250030, n_bytes=310502950, send_flow_rem priority=40000,ip,nw_src=10.0.0.1,nw_dst=10.0.0.3 actions=output:1
+ cookie=0xb0000038097bfb, duration=463.393s, table=0, n_packets=25015, n_bytes=31051466, send_flow_rem priority=40000,ip,nw_src=10.0.0.2,nw_dst=10.0.0.3 actions=output:1
+ cookie=0xb000001597e3d3, duration=463.393s, table=0, n_packets=14, n_bytes=1248, send_flow_rem priority=40000,ip,nw_src=10.0.0.3,nw_dst=10.0.0.2 actions=output:3

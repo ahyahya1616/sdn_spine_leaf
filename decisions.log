@@ -1,0 +1,52 @@
+[2026-11-29 17:29:44] CLEAR | 12 règle(s) de org.lab.atelier6 supprimée(s) (restantes : 0)
+------------------------------------------------------------------------
+[2026-11-29 17:29:57] ADMIT h1 (10.0.0.1) <-> h3 (10.0.0.3) | mode=static
+Chemin choisi : s1 (Spine 1)
+Justification : Mode statique : sélection imposée sur Spine 1 (s1).
+s1 (of:0000000000000001) | h1 (10.0.0.1/32) -> h3 (10.0.0.3/32) | OUTPUT:3 | prio=40000 | state=ADDED
+s1 (of:0000000000000001) | h3 (10.0.0.3/32) -> h1 (10.0.0.1/32) | OUTPUT:1 | prio=40000 | state=ADDED
+s3 (of:0000000000000003) | h1 (10.0.0.1/32) -> h3 (10.0.0.3/32) | OUTPUT:2 | prio=40000 | state=ADDED
+s3 (of:0000000000000003) | h3 (10.0.0.3/32) -> h1 (10.0.0.1/32) | OUTPUT:1 | prio=40000 | state=ADDED
+s5 (of:0000000000000005) | h3 (10.0.0.3/32) -> h1 (10.0.0.1/32) | OUTPUT:2 | prio=40000 | state=ADDED
+s5 (of:0000000000000005) | h1 (10.0.0.1/32) -> h3 (10.0.0.3/32) | OUTPUT:1 | prio=40000 | state=ADDED
+Vérification : 6/6 règles ADDED
+------------------------------------------------------------------------
+[2026-11-29 17:31:01] ADMIT h2 (10.0.0.2) <-> h3 (10.0.0.3) | mode=static
+Chemin choisi : s1 (Spine 1)
+Justification : Mode statique : sélection imposée sur Spine 1 (s1).
+s1 (of:0000000000000001) | h3 (10.0.0.3/32) -> h2 (10.0.0.2/32) | OUTPUT:2 | prio=40000 | state=ADDED
+s1 (of:0000000000000001) | h2 (10.0.0.2/32) -> h3 (10.0.0.3/32) | OUTPUT:3 | prio=40000 | state=ADDED
+s4 (of:0000000000000004) | h3 (10.0.0.3/32) -> h2 (10.0.0.2/32) | OUTPUT:1 | prio=40000 | state=ADDED
+s4 (of:0000000000000004) | h2 (10.0.0.2/32) -> h3 (10.0.0.3/32) | OUTPUT:2 | prio=40000 | state=ADDED
+s5 (of:0000000000000005) | h3 (10.0.0.3/32) -> h2 (10.0.0.2/32) | OUTPUT:2 | prio=40000 | state=ADDED
+s5 (of:0000000000000005) | h2 (10.0.0.2/32) -> h3 (10.0.0.3/32) | OUTPUT:1 | prio=40000 | state=ADDED
+Vérification : 6/6 règles ADDED
+------------------------------------------------------------------------
+[2026-11-29 17:36:37] CLEAR | 12 règle(s) de org.lab.atelier6 supprimée(s) (restantes : 0)
+------------------------------------------------------------------------
+[2026-11-29 17:37:07] ADMIT h1 (10.0.0.1) <-> h3 (10.0.0.3) | mode=dynamic
+s1 (Spine 1) : score max = 0.001 Mbit/s [s3:2->s1 (aller)=0.001 Mbit/s, s1:3->s5 (aller)=0.001 Mbit/s, s5:2->s1 (retour)=0.001 Mbit/s, s1:1->s3 (retour)=0.001 Mbit/s]
+s2 (Spine 2) : score max = 0.001 Mbit/s [s3:3->s2 (aller)=0.001 Mbit/s, s2:3->s5 (aller)=0.001 Mbit/s, s5:3->s2 (retour)=0.001 Mbit/s, s2:1->s3 (retour)=0.001 Mbit/s]
+Chemin choisi : s1 (Spine 1)
+Justification : Égalité dans la tolérance de 0.05 Mbit/s (s1 (Spine 1) = 0.001 Mbit/s vs s2 (Spine 2) = 0.001 Mbit/s) -> priorité Spine 1 (s1).
+s1 (of:0000000000000001) | h1 (10.0.0.1/32) -> h3 (10.0.0.3/32) | OUTPUT:3 | prio=40000 | state=ADDED
+s1 (of:0000000000000001) | h3 (10.0.0.3/32) -> h1 (10.0.0.1/32) | OUTPUT:1 | prio=40000 | state=ADDED
+s3 (of:0000000000000003) | h1 (10.0.0.1/32) -> h3 (10.0.0.3/32) | OUTPUT:2 | prio=40000 | state=ADDED
+s3 (of:0000000000000003) | h3 (10.0.0.3/32) -> h1 (10.0.0.1/32) | OUTPUT:1 | prio=40000 | state=ADDED
+s5 (of:0000000000000005) | h3 (10.0.0.3/32) -> h1 (10.0.0.1/32) | OUTPUT:2 | prio=40000 | state=ADDED
+s5 (of:0000000000000005) | h1 (10.0.0.1/32) -> h3 (10.0.0.3/32) | OUTPUT:1 | prio=40000 | state=ADDED
+Vérification : 6/6 règles ADDED
+------------------------------------------------------------------------
+[2026-11-29 17:43:11] ADMIT h2 (10.0.0.2) <-> h3 (10.0.0.3) | mode=dynamic
+s1 (Spine 1) : score max = 8.281 Mbit/s [s4:2->s1 (aller)=0.001 Mbit/s, s1:3->s5 (aller)=8.281 Mbit/s, s5:2->s1 (retour)=0.001 Mbit/s, s1:2->s4 (retour)=0.001 Mbit/s]
+s2 (Spine 2) : score max = 0.001 Mbit/s [s4:3->s2 (aller)=0.001 Mbit/s, s2:3->s5 (aller)=0.001 Mbit/s, s5:3->s2 (retour)=0.001 Mbit/s, s2:2->s4 (retour)=0.001 Mbit/s]
+Chemin choisi : s2 (Spine 2)
+Justification : s2 (Spine 2) est le moins chargé (0.001 Mbit/s vs s1 (Spine 1) = 8.281 Mbit/s).
+s2 (of:0000000000000002) | h2 (10.0.0.2/32) -> h3 (10.0.0.3/32) | OUTPUT:3 | prio=40000 | state=ADDED
+s2 (of:0000000000000002) | h3 (10.0.0.3/32) -> h2 (10.0.0.2/32) | OUTPUT:2 | prio=40000 | state=ADDED
+s4 (of:0000000000000004) | h3 (10.0.0.3/32) -> h2 (10.0.0.2/32) | OUTPUT:1 | prio=40000 | state=ADDED
+s4 (of:0000000000000004) | h2 (10.0.0.2/32) -> h3 (10.0.0.3/32) | OUTPUT:3 | prio=40000 | state=ADDED
+s5 (of:0000000000000005) | h3 (10.0.0.3/32) -> h2 (10.0.0.2/32) | OUTPUT:3 | prio=40000 | state=ADDED
+s5 (of:0000000000000005) | h2 (10.0.0.2/32) -> h3 (10.0.0.3/32) | OUTPUT:1 | prio=40000 | state=ADDED
+Vérification : 6/6 règles ADDED
+------------------------------------------------------------------------
