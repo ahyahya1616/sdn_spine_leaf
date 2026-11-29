@@ -1,0 +1,13 @@
+# Environnement virtuel Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers temporaires / éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store

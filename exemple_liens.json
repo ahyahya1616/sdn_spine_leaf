@@ -1,0 +1,136 @@
+{
+  "links": [
+    {
+      "src": {
+        "device": "of:0000000000000003",
+        "port": "2"
+      },
+      "dst": {
+        "device": "of:0000000000000001",
+        "port": "1"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000001",
+        "port": "1"
+      },
+      "dst": {
+        "device": "of:0000000000000003",
+        "port": "2"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000003",
+        "port": "3"
+      },
+      "dst": {
+        "device": "of:0000000000000002",
+        "port": "1"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000002",
+        "port": "1"
+      },
+      "dst": {
+        "device": "of:0000000000000003",
+        "port": "3"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000004",
+        "port": "2"
+      },
+      "dst": {
+        "device": "of:0000000000000001",
+        "port": "2"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000001",
+        "port": "2"
+      },
+      "dst": {
+        "device": "of:0000000000000004",
+        "port": "2"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000004",
+        "port": "3"
+      },
+      "dst": {
+        "device": "of:0000000000000002",
+        "port": "2"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000002",
+        "port": "2"
+      },
+      "dst": {
+        "device": "of:0000000000000004",
+        "port": "3"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000005",
+        "port": "2"
+      },
+      "dst": {
+        "device": "of:0000000000000001",
+        "port": "3"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000001",
+        "port": "3"
+      },
+      "dst": {
+        "device": "of:0000000000000005",
+        "port": "2"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000005",
+        "port": "3"
+      },
+      "dst": {
+        "device": "of:0000000000000002",
+        "port": "3"
+      },
+      "state": "ACTIVE"
+    },
+    {
+      "src": {
+        "device": "of:0000000000000002",
+        "port": "3"
+      },
+      "dst": {
+        "device": "of:0000000000000005",
+        "port": "3"
+      },
+      "state": "ACTIVE"
+    }
+  ]
+}

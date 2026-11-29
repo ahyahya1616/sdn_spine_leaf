@@ -1,0 +1,210 @@
+{
+  "first": {
+    "statistics": [
+      {
+        "device": "of:0000000000000001",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 3,
+            "bytesSent": 1000,
+            "durationSec": 10
+          }
+        ]
+      },
+      {
+        "device": "of:0000000000000002",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 3,
+            "bytesSent": 1000,
+            "durationSec": 10
+          }
+        ]
+      },
+      {
+        "device": "of:0000000000000003",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 3,
+            "bytesSent": 1000,
+            "durationSec": 10
+          }
+        ]
+      },
+      {
+        "device": "of:0000000000000004",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 3,
+            "bytesSent": 1000,
+            "durationSec": 10
+          }
+        ]
+      },
+      {
+        "device": "of:0000000000000005",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 10
+          },
+          {
+            "port": 3,
+            "bytesSent": 1000,
+            "durationSec": 10
+          }
+        ]
+      }
+    ]
+  },
+  "second": {
+    "statistics": [
+      {
+        "device": "of:0000000000000001",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 3,
+            "bytesSent": 10001000,
+            "durationSec": 20
+          }
+        ]
+      },
+      {
+        "device": "of:0000000000000002",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 3,
+            "bytesSent": 1000,
+            "durationSec": 20
+          }
+        ]
+      },
+      {
+        "device": "of:0000000000000003",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 3,
+            "bytesSent": 1000,
+            "durationSec": 20
+          }
+        ]
+      },
+      {
+        "device": "of:0000000000000004",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 3,
+            "bytesSent": 1000,
+            "durationSec": 20
+          }
+        ]
+      },
+      {
+        "device": "of:0000000000000005",
+        "ports": [
+          {
+            "port": 1,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 2,
+            "bytesSent": 1000,
+            "durationSec": 20
+          },
+          {
+            "port": 3,
+            "bytesSent": 1000,
+            "durationSec": 20
+          }
+        ]
+      }
+    ]
+  }
+}
